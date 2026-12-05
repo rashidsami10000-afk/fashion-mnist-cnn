@@ -1,0 +1,25 @@
+{
+  "model": "FashionCNN",
+  "input_size": 28,
+  "num_classes": 10,
+  "classes": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "normalize_mean": 0.2861981987953186,
+  "normalize_std": 0.3531375825405121,
+  "val_accuracy": 0.9416,
+  "test_accuracy": 0.9297,
+  "inference": "flip-TTA",
+  "best_epoch": 24,
+  "params": 390890,
+  "seed": 42
+}
